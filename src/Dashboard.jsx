@@ -166,7 +166,37 @@ function Dashboard() {
 
         {/* Tarjetas de Datos */}
         <section className="cards-grid">
-          
+
+        {/* Tarjeta Innovación (Índice Purecode) */}
+          <article className="data-card highlight-card index-card">
+            <div className="card-header">
+              <div className="card-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#0073cc" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+                <span>ÍNDICE PURECODE (SALUD HÍDRICA)</span>
+              </div>
+              <span className={`badge ${phSaludable ? 'badge-blue' : 'badge-red'}`}>
+                {phSaludable ? 'ESTABLE' : 'PELIGRO'}
+              </span>
+            </div>
+            <div className="index-body">
+              <div className="progress-circle" style={{ borderColor: phSaludable ? '#0073cc' : '#D3435C' }}>
+                <span className="percentage" style={{ color: phSaludable ? '#0073cc' : '#D3435C' }}>
+                  {phSaludable ? '100%' : 'Riesgo'}
+                </span>
+              </div>
+              <div className="index-info">
+                <p>
+                  {phSaludable 
+                    ? "Las variables cruzadas no muestran riesgo de contaminación inminente." 
+                    : "¡ATENCIÓN! El pH o los valores de sólidos disueltos se encuentran fuera del rango seguro."
+                  }
+                </p>
+              </div>
+            </div>
+          </article>
+
           {/* Tarjeta de pH */}
           <article className="data-card">
             <div className="card-header">
@@ -258,36 +288,6 @@ function Dashboard() {
             <div className="card-footer">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
               <span>Cumple con los estándares de la OMS para agua.</span>
-            </div>
-          </article>
-
-          {/* Tarjeta Innovación */}
-          <article className="data-card highlight-card">
-            <div className="card-header">
-              <div className="card-title">
-                <svg viewBox="0 0 24 24" fill="none" stroke="#0073cc" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
-                </svg>
-                <span>ÍNDICE PURECODE (SALUD HÍDRICA)</span>
-              </div>
-              <span className={`badge ${phSaludable ? 'badge-blue' : 'badge-red'}`}>
-                {phSaludable ? 'ESTABLE' : 'PELIGRO'}
-              </span>
-            </div>
-            <div className="index-body">
-              <div className="progress-circle" style={{ borderColor: phSaludable ? '#0073cc' : '#D3435C' }}>
-                <span className="percentage" style={{ color: phSaludable ? '#0073cc' : '#D3435C' }}>
-                  {phSaludable ? '100%' : 'Riesgo'}
-                </span>
-              </div>
-              <div className="index-info">
-                <p>
-                  {phSaludable 
-                    ? "Las variables cruzadas no muestran riesgo de contaminación inminente." 
-                    : "¡ATENCIÓN! El pH o los valores de sólidos disueltos se encuentran fuera del rango seguro."
-                  }
-                </p>
-              </div>
             </div>
           </article>
 

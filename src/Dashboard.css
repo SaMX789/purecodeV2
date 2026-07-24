@@ -303,15 +303,33 @@
 }
 
 /* Tarjeta Índice PureCode */
+.index-card {
+  padding: 32px;
+}
+
+.index-card .card-title {
+  font-size: 14px;
+}
+
+.index-card .card-title svg {
+  width: 24px;
+  height: 24px;
+}
+
+.index-card .badge {
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
 .index-body {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 32px;
 }
 
 .progress-circle {
-  width: 80px;
-  height: 80px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   background: conic-gradient(#0073cc 98%, #e2e8f0 0);
   display: flex;
@@ -323,24 +341,24 @@
 .progress-circle::before {
   content: "";
   position: absolute;
-  width: 65px;
-  height: 65px;
+  width: 100px;
+  height: 100px;
   background-color: white;
   border-radius: 50%;
 }
 
 .percentage {
   position: relative;
-  font-size: 20px;
+  font-size: 32px;
   font-weight: 800;
   color: #0f172a;
 }
 
 .index-info p {
   margin: 0;
-  font-size: 14px;
+  font-size: 16px;
   color: #475569;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 /* =========================================
@@ -463,6 +481,18 @@ body.dark-theme .card-footer span {
 body.dark-theme .main-metric .unit,
 body.dark-theme .sub-metric .range {
   color: #d1d1d6;
+}
+
+body.dark-theme .progress-circle::before {
+  background-color: #1c1c1e;
+}
+
+body.dark-theme .percentage {
+  color: #ffffff;
+}
+
+body.dark-theme .index-info p {
+  color: #aeaeb2;
 }
 
 body.dark-theme .nav-item {
